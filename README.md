@@ -330,3 +330,11 @@ No Defi license yet?
 → Upgrade from Standard — $300: [Purchase here](https://checkout.gunbot.com/crazymop/promoStandardToDefi)  
 → Upgrade from Pro — $100: [Purchase here](https://checkout.gunbot.com/crazymop/promoProToDefi)  
 → New to Gunbot: Grab Unlimited subscription [Purchase here](https://checkout.gunbot.com/crazymop/unlimitedMonthly)
+
+### Configure the exchange that executes your orders
+
+Use the Gunbot setup guide for the exchange where your orders are placed, not necessarily the exchange that supplies your signals. For example, if you read Binance market data but execute on Hyperliquid, follow the Hyperliquid guide for order execution.
+
+- [Hyperliquid setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/hyperliquid-api-configuration/)
+- [Aster Futures setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/aster-api-configuration/)
+- [dYdX v4 setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/dydx-v4-api-configuration/)
