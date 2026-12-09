@@ -338,3 +338,4 @@ Use the Gunbot setup guide for the exchange where your orders are placed, not ne
 - [Hyperliquid setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/hyperliquid-api-configuration/)
 - [Aster Futures setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/aster-api-configuration/)
 - [dYdX v4 setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/dydx-v4-api-configuration/)
+- [Binance Futures setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/binance-futures-api-key-creation/)
